@@ -1,0 +1,28 @@
+spring:
+  application:
+    name:ai-agent
+  profiles:
+    active: local
+  ai:
+    dashscope:
+      api-key: sk-ws-H.RYRMYHP.Bsnf.MEUCIHMbkRfpEJ0ft0VamxVfunP2feCu4_YFBuJjrpUcrsyeAiEAuPZZbSQtn8HI4JLi4zw8jDbuCAAFP6wV0BdQi5DSLgQ
+      chat:
+        options:
+          model: qwen-plus
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: gemma3:1b
+
+server:
+  port: 8123
+  servlet:
+      context-path: /api
+# 联网搜索 API Key（Phase 5 用，先占位）
+search-api:
+  api-key: YOUR_SEARCH_API_KEY
+
+# 日志：把 Spring AI 调到 DEBUG 看清调用细节
+logging:
+  level:
+    org.springframework.ai: INFO
