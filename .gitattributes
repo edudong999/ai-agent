@@ -1,0 +1,3 @@
+# Normalize line endings: every text file is committed as LF,
+# and is checked out as LF (overrides core.autocrlf on Windows).
+* text=auto eol=lf
